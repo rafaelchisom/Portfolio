@@ -1,6 +1,6 @@
 # Raphael Ariguzor — Portfolio
 
-A static portfolio site: `index.html`, `styles.css`, `script.js` and `favicon.svg`. No build step and no dependencies. Fonts load from Google Fonts.
+A static portfolio site. The homepage is `index.html` with `home.css` and `home.js`; the case-study pages (`nicu.html`, `dhaf.html`, `oya.html`, `gym-log.html`) use `styles.css` and `script.js`. No build step and no dependencies. Fonts load from Google Fonts.
 
 ## Preview locally
 
@@ -23,5 +23,9 @@ Every push to the connected branch redeploys the site.
 
 ## Editing
 
-- **Projects:** each project is an `<li class="project">` in `index.html`. Its `data-tags` (`web`, `mobile`, `data`) control which filter button shows it.
-- **Colours and fonts:** the variables at the top of `styles.css`. The `@media (prefers-color-scheme: dark)` block holds the dark-mode colours.
+- **Projects:** each project is an `<li class="title">` in the catalog in `index.html`. `home.js` builds the rows, the Top 10 (the first ten entries, in order) and the details pop-up from it.
+  - `data-tags` (`ai`, `web`, `mobile`, `data`) decide which rows show it.
+  - `data-h` is the hue (0–360) of its generated artwork, `data-mono` the big word on it, and `data-badge` the optional red label (such as `Live`).
+  - Links in `.t-links` become the pop-up's buttons; mark a case study with `class="t-case"` to make it the main button. A project with no links gets an "Ask for a demo" email button.
+- **Experience:** each role is an `<li class="ep">` inside a season in the Episodes section.
+- **Colours and fonts:** the variables at the top of `home.css` (homepage) and `styles.css` (case studies).

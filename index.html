@@ -5,338 +5,376 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Raphael Ariguzor — Lead AI Engineer</title>
   <meta name="description" content="Raphael Ariguzor is a Lead AI Engineer in Hull, UK, building machine-learning and generative-AI products, with over a decade of software engineering across mobile, web and data.">
-  <meta name="theme-color" content="#f4f1ea" media="(prefers-color-scheme: light)">
-  <meta name="theme-color" content="#111317" media="(prefers-color-scheme: dark)">
+  <meta name="theme-color" content="#141414">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Raphael Ariguzor — Lead AI Engineer">
   <meta property="og:description" content="AI engineering, machine learning and over a decade of software development across mobile, web and data.">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css">
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="home.css">
   <script>document.documentElement.classList.add('js');</script>
 </head>
 <body>
-  <a class="skip" href="#experience">Skip to experience</a>
-  <div class="bg-grid" aria-hidden="true"></div>
-  <div class="bg-grain" aria-hidden="true"></div>
+  <a class="skip" href="#work">Skip to projects</a>
+
+  <!-- ── Who's watching? (shown once per visit; JS only) ─────────── -->
+  <dialog class="profiles" aria-labelledby="who-title">
+    <div class="profiles-inner">
+      <p class="wordmark wordmark-lg" aria-hidden="true">Ariguzor</p>
+      <h2 id="who-title">Who's watching?</h2>
+      <ul class="profile-list">
+        <li><button type="button" class="profile" data-profile="Recruiter"><span class="avatar" style="--h:358" aria-hidden="true">R</span><span>Recruiter</span></button></li>
+        <li><button type="button" class="profile" data-profile="Engineer"><span class="avatar" style="--h:210" aria-hidden="true">&lt;/&gt;</span><span>Engineer</span></button></li>
+        <li><button type="button" class="profile" data-profile="Collaborator"><span class="avatar" style="--h:42" aria-hidden="true">+</span><span>Collaborator</span></button></li>
+        <li><button type="button" class="profile" data-profile="Guest"><span class="avatar" style="--h:150" aria-hidden="true">:)</span><span>Just browsing</span></button></li>
+      </ul>
+    </div>
+  </dialog>
+  <div class="intro" aria-hidden="true"><span class="wordmark">Ariguzor</span></div>
 
   <header class="top">
-    <a class="mark" href="#" aria-label="Raphael Ariguzor, back to top">RA</a>
+    <a class="wordmark" href="#" aria-label="Raphael Ariguzor, back to top">Ariguzor</a>
     <nav aria-label="Sections">
+      <a href="#" class="is-current">Home</a>
       <a href="#experience">Experience</a>
       <a href="#work">Projects</a>
       <a href="#skills">Skills</a>
-      <a href="#contact" class="nav-cta">Contact</a>
+      <a href="#contact">Contact</a>
     </nav>
+    <div class="top-right">
+      <a class="top-cta" href="mailto:rafaelchisom@gmail.com">Hire me</a>
+      <button type="button" class="me" aria-label="Switch profile"><span class="avatar avatar-sm" style="--h:358" aria-hidden="true">R</span></button>
+    </div>
   </header>
 
   <main>
-    <!-- ── Hero ─────────────────────────────────────────────── -->
-    <section class="hero">
-      <canvas class="net" aria-hidden="true"></canvas>
-      <div class="wrap hero-inner">
-        <p class="terminal"><span class="prompt" aria-hidden="true">&gt;</span> Lead AI Engineer @ SmartSearch <span class="sep" aria-hidden="true">//</span> Hull, UK<span class="caret" aria-hidden="true"></span></p>
-        <h1 class="name" aria-label="Raphael Ariguzor"><span class="scramble" data-text="Raphael" aria-hidden="true">Raphael</span> <span class="scramble outline" data-text="Ariguzor" aria-hidden="true">Ariguzor</span></h1>
-        <p class="typed-line">I build <span class="typed" data-words="machine-learning models|generative-AI products|mobile banking apps|data pipelines|systems that scale">machine-learning models</span><span class="typed-caret" aria-hidden="true"></span></p>
-        <p class="lede">More than a decade turning ideas into reliable software — from Xamarin apps for banks and insurers to AI strategy and engineering today.</p>
-        <div class="hero-actions">
-          <a class="btn btn-solid" href="#experience">See my experience <span aria-hidden="true">→</span></a>
-          <a class="btn btn-glass" href="mailto:rafaelchisom@gmail.com">Email me</a>
+    <!-- ── Billboard ───────────────────────────────────────────────── -->
+    <section class="billboard" aria-labelledby="hero-title">
+      <div class="bb-art" aria-hidden="true">
+        <canvas class="net"></canvas>
+      </div>
+      <div class="bb-content">
+        <p class="series"><span class="r-badge" aria-hidden="true">R</span> Career <span class="dim">·</span> Series</p>
+        <h1 id="hero-title" class="bb-title">Raphael<br>Ariguzor</h1>
+        <p class="top10"><span class="t10-badge" aria-hidden="true">Top<b>10</b></span> #1 in portfolios you're watching right now</p>
+        <p class="bb-meta">
+          <span class="match">12+ years</span>
+          <span>2014–2026</span>
+          <span class="rating">MSc AI</span>
+          <span>10 roles</span>
+          <span class="hd">HD</span>
+        </p>
+        <p class="bb-lede">A software engineer who moved from mobile banking and insurance apps into AI. Now Lead AI Engineer at SmartSearch, building machine-learning and generative-AI products, and IT Lead for a health non-profit.</p>
+        <div class="bb-actions">
+          <a class="btn btn-play" href="#experience"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4l15 8-15 8z"/></svg> Play</a>
+          <a class="btn btn-info" href="#about"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10" fill="none" stroke="currentColor" stroke-width="2"/><path d="M11 10h2v7h-2zM11 7h2v2h-2z"/></svg> More info</a>
         </div>
       </div>
-      <div class="wrap">
-        <dl class="stats">
-          <div class="stat"><dt>Years building software</dt><dd><span class="count" data-to="12">12</span>+</dd></div>
-          <div class="stat"><dt>Roles, from banking to AI</dt><dd><span class="count" data-to="10">10</span></dd></div>
-          <div class="stat"><dt>Public projects on GitHub</dt><dd><span class="count" data-to="8">8</span></dd></div>
-          <div class="stat"><dt>MSc, University of Hull</dt><dd>AI<span class="amp">&amp;</span>DS</dd></div>
-        </dl>
+      <div class="bb-side">
+        <button type="button" class="round motion-toggle" aria-label="Pause background animation">
+          <svg class="i-pause" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 5h3v14H7zM14 5h3v14h-3z"/></svg>
+          <svg class="i-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4l13 8-13 8z"/></svg>
+        </button>
+        <span class="sash">Hull, UK</span>
       </div>
     </section>
 
-    <div class="ticker" aria-hidden="true">
-      <div class="ticker-track">
-        <span>Generative AI</span><span>Machine learning</span><span>Prompt engineering</span><span>Deep learning</span><span>C# · .NET</span><span>Xamarin</span><span>Python</span><span>ETL pipelines</span><span>Azure DevOps</span><span>PostgreSQL</span>
-        <span>Generative AI</span><span>Machine learning</span><span>Prompt engineering</span><span>Deep learning</span><span>C# · .NET</span><span>Xamarin</span><span>Python</span><span>ETL pipelines</span><span>Azure DevOps</span><span>PostgreSQL</span>
-      </div>
+    <div class="rows" id="work">
+      <!-- ── Continue watching ──────────────────────────────────────── -->
+      <section class="row" aria-labelledby="cw-title">
+        <h2 id="cw-title" class="row-title">Continue watching for <span class="who">you</span></h2>
+        <div class="row-viewport">
+          <ul class="track track-wide">
+            <li><a class="cw" href="#ep-smartsearch" data-episode="ep-smartsearch" style="--h:358">
+              <span class="cw-art"><span class="mono" aria-hidden="true">AI</span><span class="cw-label">S3 : E1</span></span>
+              <span class="cw-bar" aria-hidden="true"><span style="width:12%"></span></span>
+              <span class="cw-text"><strong>Lead AI Engineer</strong><span>SmartSearch · Jun 2026 — Present</span></span>
+            </a></li>
+            <li><a class="cw" href="#ep-dhaf" data-episode="ep-dhaf" style="--h:205">
+              <span class="cw-art"><span class="mono" aria-hidden="true">IT</span><span class="cw-label">S3 : E2</span></span>
+              <span class="cw-bar" aria-hidden="true"><span style="width:55%"></span></span>
+              <span class="cw-text"><strong>IT Lead</strong><span>Digital Healthcare Access Foundation · Ongoing</span></span>
+            </a></li>
+            <li><a class="cw" href="nicu.html" data-open="nicu" style="--h:350">
+              <span class="cw-art"><span class="mono" aria-hidden="true">NICU</span><span class="cw-label">Pilot 2026</span></span>
+              <span class="cw-bar" aria-hidden="true"><span style="width:80%"></span></span>
+              <span class="cw-text"><strong>NICU Network</strong><span>Preparing for the Abuja pilot</span></span>
+            </a></li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- Rows filled by home.js from the catalog below -->
+      <section class="row row-top10" data-row="top10" aria-labelledby="t10-title" hidden>
+        <h2 id="t10-title" class="row-title">Top 10 projects in the portfolio today</h2>
+        <div class="row-viewport"><ul class="track track-posters"></ul></div>
+      </section>
+      <section class="row" data-row="ai" aria-labelledby="ai-title" hidden>
+        <h2 id="ai-title" class="row-title">AI originals</h2>
+        <div class="row-viewport"><ul class="track"></ul></div>
+      </section>
+      <section class="row" data-row="web" aria-labelledby="web-title" hidden>
+        <h2 id="web-title" class="row-title">Built for the web</h2>
+        <div class="row-viewport"><ul class="track"></ul></div>
+      </section>
+      <section class="row" data-row="data mobile" aria-labelledby="dm-title" hidden>
+        <h2 id="dm-title" class="row-title">Data, ML &amp; mobile classics</h2>
+        <div class="row-viewport"><ul class="track"></ul></div>
+      </section>
     </div>
 
-    <!-- ── Experience ───────────────────────────────────────── -->
-    <section id="experience" class="wrap section" aria-labelledby="exp-title">
-      <header class="section-head" data-reveal>
-        <p class="kicker"><span>01</span> Experience</p>
-        <h2 id="exp-title">Where I've <em>worked</em></h2>
-      </header>
-
-      <ol class="timeline">
-        <li class="job is-now" data-reveal>
-          <p class="j-when">Jun 2026 — Present</p>
-          <div class="j-card">
-            <h3>Lead AI Engineer</h3>
-            <p class="j-at">SmartSearch</p>
-            <ul class="j-points">
-              <li>Leading the design, development and deployment of AI-powered solutions.</li>
-              <li>Driving AI strategy and innovation across products and services.</li>
-              <li>Building and optimising machine-learning and generative-AI applications with cross-functional teams.</li>
-            </ul>
-          </div>
-        </li>
-        <li class="job is-now" data-reveal>
-          <p class="j-when">Present</p>
-          <div class="j-card">
-            <h3>IT Lead</h3>
-            <p class="j-at">Digital Healthcare Access Foundation</p>
-            <ul class="j-points">
-              <li>Leading the non-profit's technology: digital platforms, infrastructure, automation, cybersecurity and process improvement.</li>
-              <li>Rebuilt and hosts <a href="https://dhafinitiatives.org" rel="noopener">dhafinitiatives.org</a> on PostgreSQL, Docker and Render.</li>
-            </ul>
-          </div>
-        </li>
-        <li class="job" data-reveal>
-          <p class="j-when">Dec 2024 — May 2026</p>
-          <div class="j-card">
-            <h3>AI Business Systems Developer</h3>
-            <p class="j-at">ResQ</p>
-            <ul class="j-points">
-              <li>Designed and implemented AI-driven solutions to optimise business processes, using advanced prompt engineering.</li>
-              <li>Built and maintained ETL pipelines for data integration and processing.</li>
-              <li>Worked on DevOps automation, scalability and reliability, aligning AI capabilities with business goals.</li>
-            </ul>
-          </div>
-        </li>
-        <li class="job" data-reveal>
-          <p class="j-when">Nov 2022 — Nov 2024</p>
-          <div class="j-card">
-            <h3>Advanced AI Trainer</h3>
-            <p class="j-at">Invisible Technologies Inc.</p>
-            <ul class="j-points">
-              <li>Developed and improved machine-learning models, including deep learning and reinforcement learning.</li>
-              <li>Managed the AI development lifecycle from data collection to performance evaluation, and supervised data annotation.</li>
-              <li>Advocated ethical AI practice: transparency and mitigating bias in model development.</li>
-            </ul>
-          </div>
-        </li>
-        <li class="job" data-reveal>
-          <p class="j-when">Jan 2022 — Dec 2022</p>
-          <div class="j-card">
-            <h3>Xamarin Developer</h3>
-            <p class="j-at">Sterling Bank Plc</p>
-            <ul class="j-points">
-              <li>Extended the Sterling One banking app across mobile devices with Xamarin.Forms.</li>
-              <li>Developed cloud-based SaaS payment products in an agile product team, with unit testing and documentation.</li>
-            </ul>
-          </div>
-        </li>
-        <li class="job" data-reveal>
-          <p class="j-when">Jul 2022 — Sep 2022</p>
-          <div class="j-card">
-            <h3>Full-stack Developer</h3>
-            <p class="j-at">Parthian Partners</p>
-            <ul class="j-points">
-              <li>Designed the Dealerfront application for the investment department with .NET Core, C#, SQL and Angular.</li>
-              <li>Strengthened backend services and reported monthly to executive management.</li>
-            </ul>
-          </div>
-        </li>
-        <li class="job" data-reveal>
-          <p class="j-when">Jun 2018 — Sep 2022</p>
-          <div class="j-card">
-            <h3>Xamarin &amp; C# Developer</h3>
-            <p class="j-at">AXA Mansard</p>
-            <ul class="j-points">
-              <li>Team lead for mobile application development (myAXAsol).</li>
-              <li>Developed the service-desk web application and supported network infrastructure.</li>
-              <li>Researched insurtech and fintech for "Project Maximus", the group's five-year strategy.</li>
-            </ul>
-          </div>
-        </li>
-        <li class="job job-earlier" data-reveal>
-          <p class="j-when">2014 — 2018</p>
-          <details class="j-card earlier">
-            <summary><h3>Earlier roles</h3><span class="earlier-hint">3 roles — show</span></summary>
-            <ul>
-              <li><strong>Application &amp; Database Manager</strong>Access Bank Plc · 2017 — 2018</li>
-              <li><strong>Business Development Manager</strong>Direct Digital Limited · 2016 — 2017</li>
-              <li><strong>Software Developer Intern</strong>Cyberspace Nigeria · 2014 — 2016</li>
-            </ul>
-          </details>
-        </li>
-      </ol>
-    </section>
-
-    <!-- ── Projects ─────────────────────────────────────────── -->
-    <section id="work" class="wrap section" aria-labelledby="work-title">
-      <header class="section-head" data-reveal>
-        <p class="kicker"><span>02</span> Projects</p>
-        <h2 id="work-title">Things I've <em>built</em></h2>
-      </header>
-
-      <div class="filters" role="group" aria-label="Filter projects" data-reveal>
-        <button type="button" class="chip is-on" data-filter="all" aria-pressed="true">All</button>
-        <button type="button" class="chip" data-filter="ai" aria-pressed="false">AI</button>
-        <button type="button" class="chip" data-filter="web" aria-pressed="false">Web</button>
-        <button type="button" class="chip" data-filter="mobile" aria-pressed="false">Mobile</button>
-        <button type="button" class="chip" data-filter="data" aria-pressed="false">Data &amp; ML</button>
-      </div>
-
-      <ul class="projects">
-        <li class="project feature" data-tags="web" data-reveal>
-          <div class="p-top"><span class="p-num">01</span><span class="p-live p-private"><span aria-hidden="true">◆</span>Flagship · private</span></div>
+    <!-- ── Catalog: one entry per project ──────────────────────────────
+         home.js builds the rows and the detail modal from these entries.
+         data-tags: ai, web, mobile, data · data-h: art hue · data-mono: poster word -->
+    <section id="catalog" class="catalog-wrap" aria-labelledby="catalog-title">
+      <h2 id="catalog-title" class="row-title">All projects</h2>
+      <ul class="catalog">
+        <li class="title" id="nicu" data-tags="web" data-h="350" data-mono="NICU" data-badge="Private · flagship">
           <h3>NICU Network</h3>
-          <p>A real-time neonatal referral and coordination platform for the Digital Healthcare Access Foundation's Abuja pilot. Live bed availability across hospitals, broadcast-and-offer referral matching, and a 24/7 coordination console with shifts, handovers and an audit trail the database itself makes tamper-proof.</p>
+          <p class="t-desc">A real-time neonatal referral and coordination platform for the Digital Healthcare Access Foundation's Abuja pilot. Live bed availability across hospitals, broadcast-and-offer referral matching, and a 24/7 coordination console with shifts, handovers and an audit trail the database itself makes tamper-proof.</p>
           <ul class="tags"><li>React</li><li>TypeScript</li><li>FastAPI</li><li>Postgres</li><li>Supabase Realtime</li></ul>
-          <div class="p-links">
-            <a href="nicu.html" class="p-case">Read the case study <span aria-hidden="true">→</span></a>
-          </div>
+          <p class="t-links"><a href="nicu.html" class="t-case">Read the case study</a></p>
         </li>
-
-        <li class="project feature" data-tags="web" data-reveal>
-          <div class="p-top"><span class="p-num">02</span><span class="p-live"><span class="pulse" aria-hidden="true"></span>Live</span></div>
+        <li class="title" id="dhaf" data-tags="web" data-h="205" data-mono="DHAF" data-badge="Live">
           <h3>DHAF website</h3>
-          <p>The public website and content-management system for the Digital Healthcare Access Foundation. Moved from a cPanel/MySQL package to PostgreSQL on Supabase, containerised with Docker on Render, with uploads on Supabase Storage and a mobile-first public site.</p>
+          <p class="t-desc">The public website and content-management system for the Digital Healthcare Access Foundation. Moved from a cPanel/MySQL package to PostgreSQL on Supabase, containerised with Docker on Render, with uploads on Supabase Storage and a mobile-first public site.</p>
           <ul class="tags"><li>PHP</li><li>PostgreSQL</li><li>Supabase</li><li>Docker</li><li>Render</li></ul>
-          <div class="p-links">
-            <a href="dhaf.html" class="p-case">Read the case study <span aria-hidden="true">→</span></a>
-            <a href="https://dhafinitiatives.org" rel="noopener">Live site <span aria-hidden="true">↗</span></a>
-            <a href="https://github.com/rafaelchisom/hsi-website" rel="noopener">Code <span aria-hidden="true">↗</span></a>
-          </div>
+          <p class="t-links"><a href="dhaf.html" class="t-case">Read the case study</a><a href="https://dhafinitiatives.org" rel="noopener">Live site</a><a href="https://github.com/rafaelchisom/hsi-website" rel="noopener">Code</a></p>
         </li>
-
-        <li class="project feature" data-tags="web ai" data-reveal>
-          <div class="p-top"><span class="p-num">03</span><span class="p-live"><span class="pulse" aria-hidden="true"></span>Live</span></div>
+        <li class="title" id="oya" data-tags="web ai" data-h="42" data-mono="OYA" data-badge="Live">
           <h3>Oya Quiz</h3>
-          <p>A live multiplayer quiz game. The host runs it on a big screen while players join from their phones, with real-time updates. Players can type any topic to get a fresh AI-generated round, and a stats dashboard tracks games, players and the hardest questions.</p>
+          <p class="t-desc">A live multiplayer quiz game. The host runs it on a big screen while players join from their phones, with real-time updates. Players can type any topic to get a fresh AI-generated round, and a stats dashboard tracks games, players and the hardest questions.</p>
           <ul class="tags"><li>JavaScript</li><li>Supabase Realtime</li><li>AI generation</li></ul>
-          <div class="p-links">
-            <a href="oya.html" class="p-case">Read the case study <span aria-hidden="true">→</span></a>
-            <a href="https://oyaquiz.com" rel="noopener">Live site <span aria-hidden="true">↗</span></a>
-            <a href="https://github.com/rafaelchisom/Oya-Quiz" rel="noopener">Code <span aria-hidden="true">↗</span></a>
-          </div>
+          <p class="t-links"><a href="oya.html" class="t-case">Read the case study</a><a href="https://oyaquiz.com" rel="noopener">Live site</a><a href="https://github.com/rafaelchisom/Oya-Quiz" rel="noopener">Code</a></p>
         </li>
-
-        <li class="project" data-tags="web ai" data-reveal>
-          <div class="p-top"><span class="p-num">04</span><span class="p-live p-private"><span aria-hidden="true">◆</span>Private · prototype</span></div>
+        <li class="title" id="referral" data-tags="web ai" data-h="275" data-mono="Rx" data-badge="Private prototype">
           <h3>ReferralAI</h3>
-          <p>Drafts a clinical referral email from screenshots of notes, labs or ECGs. A two-stage pipeline: GPT-4o vision first merges several images into one clinical summary the doctor can review and edit, then a low-temperature generation step writes the email as structured JSON. The clinician always reviews before sending.</p>
+          <p class="t-desc">Drafts a clinical referral email from screenshots of notes, labs or ECGs. A two-stage pipeline: GPT-4o vision first merges several images into one clinical summary the doctor can review and edit, then a low-temperature generation step writes the email as structured JSON. The clinician always reviews before sending.</p>
           <ul class="tags"><li>GPT-4o vision</li><li>Prompt engineering</li><li>Structured output</li><li>Human-in-the-loop</li></ul>
         </li>
-
-        <li class="project" data-tags="web ai" data-reveal>
-          <div class="p-top"><span class="p-num">05</span><span class="p-live p-private"><span aria-hidden="true">◆</span>Private · prototype</span></div>
+        <li class="title" id="copilot" data-tags="web ai" data-h="320" data-mono="Script" data-badge="Private prototype">
           <h3>Daily Content Co-pilot</h3>
-          <p>An AI script writer for talking-head creators. A short onboarding captures the creator's name, tone and story, which shape every prompt. It suggests six topics with spoken hooks as structured JSON, then writes a timed script — hook, body, call to action and caption. History and favourites stay on the device.</p>
+          <p class="t-desc">An AI script writer for talking-head creators. A short onboarding captures the creator's name, tone and story, which shape every prompt. It suggests six topics with spoken hooks as structured JSON, then writes a timed script — hook, body, call to action and caption. History and favourites stay on the device.</p>
           <ul class="tags"><li>GPT-4o</li><li>Persona prompting</li><li>JSON output</li><li>JavaScript</li></ul>
         </li>
-
-        <li class="project" data-tags="web mobile" data-reveal>
-          <div class="p-top"><span class="p-num">06</span><span class="p-live p-private"><span aria-hidden="true">◆</span>Private</span></div>
+        <li class="title" id="gym" data-tags="web mobile" data-h="140" data-mono="GYM" data-badge="Private">
           <h3>Gym Log</h3>
-          <p>An installable workout-tracking app for a group of friends: sessions and exercises, streaks, monthly goals, a leaderboard and nudges. No backend server — row-level security and aggregate-only database functions keep everyone's data their own.</p>
+          <p class="t-desc">An installable workout-tracking app for a group of friends: sessions and exercises, streaks, monthly goals, a leaderboard and nudges. No backend server — row-level security and aggregate-only database functions keep everyone's data their own.</p>
           <ul class="tags"><li>PWA</li><li>JavaScript</li><li>Supabase</li><li>Row-level security</li></ul>
-          <div class="p-links">
-            <a href="gym-log.html" class="p-case">Read the case study <span aria-hidden="true">→</span></a>
-          </div>
+          <p class="t-links"><a href="gym-log.html" class="t-case">Read the case study</a></p>
         </li>
-
-        <li class="project" data-tags="web" data-reveal>
-          <div class="p-top"><span class="p-num">07</span></div>
+        <li class="title" id="slides" data-tags="web" data-h="18" data-mono="Spin">
           <h3>Slide Roulette &amp; Trib3 Slide Night</h3>
-          <p>An app for presentation nights. Guests claim topics, hit "Surprise me", swap and suggest topics; on the night, Showtime mode spins for the next presenter and runs a 10-minute timer with a chime and confetti.</p>
+          <p class="t-desc">An app for presentation nights. Guests claim topics, hit "Surprise me", swap and suggest topics; on the night, Showtime mode spins for the next presenter and runs a 10-minute timer with a chime and confetti.</p>
           <ul class="tags"><li>JavaScript</li><li>Supabase</li><li>SQL</li></ul>
-          <div class="p-links">
-            <a href="https://github.com/rafaelchisom/slide-roulette" rel="noopener">Code <span aria-hidden="true">↗</span></a>
-            <a href="https://github.com/rafaelchisom/Tribesocial" rel="noopener">Trib3 edition <span aria-hidden="true">↗</span></a>
-          </div>
+          <p class="t-links"><a href="https://github.com/rafaelchisom/slide-roulette" rel="noopener">Code</a><a href="https://github.com/rafaelchisom/Tribesocial" rel="noopener">Trib3 edition</a></p>
         </li>
-
-        <li class="project" data-tags="web ai" data-reveal>
-          <div class="p-top"><span class="p-num">08</span></div>
+        <li class="title" id="bible" data-tags="web ai" data-h="32" data-mono="Verse">
           <h3>Bible Verse Finder</h3>
-          <p>Enter a topic like anxiety, hope or grief and get relevant Bible verses back, using the OpenAI API behind an ASP.NET Core Razor Pages front end.</p>
+          <p class="t-desc">Enter a topic like anxiety, hope or grief and get relevant Bible verses back, using the OpenAI API behind an ASP.NET Core Razor Pages front end.</p>
           <ul class="tags"><li>C#</li><li>ASP.NET Core</li><li>OpenAI API</li><li>Docker</li></ul>
-          <div class="p-links">
-            <a href="https://github.com/rafaelchisom/BibleVerseFinderApp" rel="noopener">Code <span aria-hidden="true">↗</span></a>
-          </div>
+          <p class="t-links"><a href="https://github.com/rafaelchisom/BibleVerseFinderApp" rel="noopener">Code</a></p>
         </li>
-
-        <li class="project" data-tags="data" data-reveal>
-          <div class="p-top"><span class="p-num">09</span></div>
+        <li class="title" id="leather" data-tags="data" data-h="12" data-mono="U-Net">
           <h3>Leather defect detection</h3>
-          <p>A U-Net convolutional neural network that finds defects across six classes in images of leather, with OpenCV pre-processing, an 80/20 train/test split and Keras segmentation.</p>
+          <p class="t-desc">A U-Net convolutional neural network that finds defects across six classes in images of leather, with OpenCV pre-processing, an 80/20 train/test split and Keras segmentation.</p>
           <ul class="tags"><li>Python</li><li>TensorFlow / Keras</li><li>OpenCV</li></ul>
-          <div class="p-links">
-            <a href="https://github.com/rafaelchisom/ML-projects" rel="noopener">Notebook <span aria-hidden="true">↗</span></a>
-          </div>
+          <p class="t-links"><a href="https://github.com/rafaelchisom/ML-projects" rel="noopener">Notebook</a></p>
         </li>
-
-        <li class="project" data-tags="data" data-reveal>
-          <div class="p-top"><span class="p-num">10</span></div>
+        <li class="title" id="maternal" data-tags="data" data-h="172" data-mono="PCA">
           <h3>Maternal health data mining</h3>
-          <p>Health-screening records analysed with clustering, principal component analysis, association-rule mining and statistical modelling to surface patterns in maternal health.</p>
+          <p class="t-desc">Health-screening records analysed with clustering, principal component analysis, association-rule mining and statistical modelling to surface patterns in maternal health.</p>
           <ul class="tags"><li>Python</li><li>pandas</li><li>scikit-learn</li><li>statsmodels</li></ul>
-          <div class="p-links">
-            <a href="https://github.com/rafaelchisom/ML-projects" rel="noopener">Notebook <span aria-hidden="true">↗</span></a>
-          </div>
+          <p class="t-links"><a href="https://github.com/rafaelchisom/ML-projects" rel="noopener">Notebook</a></p>
         </li>
-
-        <li class="project" data-tags="mobile" data-reveal>
-          <div class="p-top"><span class="p-num">11</span></div>
+        <li class="title" id="erranders" data-tags="mobile" data-h="95" data-mono="Run">
           <h3>Erranders</h3>
-          <p>A cross-platform mobile app that connects customers with errand runners, with profiles, payment-method management and support screens.</p>
+          <p class="t-desc">A cross-platform mobile app that connects customers with errand runners, with profiles, payment-method management and support screens.</p>
           <ul class="tags"><li>C#</li><li>Xamarin.Forms</li><li>Android</li><li>iOS</li></ul>
-          <div class="p-links">
-            <a href="https://github.com/rafaelchisom/Erranders" rel="noopener">Code <span aria-hidden="true">↗</span></a>
-          </div>
+          <p class="t-links"><a href="https://github.com/rafaelchisom/Erranders" rel="noopener">Code</a></p>
         </li>
-
-        <li class="project" data-tags="mobile" data-reveal>
-          <div class="p-top"><span class="p-num">12</span></div>
+        <li class="title" id="sol" data-tags="mobile" data-h="228" data-mono="SOL">
           <h3>SOL Lite (Axasollite)</h3>
-          <p>A Xamarin insurance app for selling insurance products on the go.</p>
+          <p class="t-desc">A Xamarin insurance app for selling insurance products on the go.</p>
           <ul class="tags"><li>C#</li><li>Xamarin</li><li>Mobile</li></ul>
-          <div class="p-links">
-            <a href="https://github.com/rafaelchisom/Axasollite" rel="noopener">Code <span aria-hidden="true">↗</span></a>
-          </div>
+          <p class="t-links"><a href="https://github.com/rafaelchisom/Axasollite" rel="noopener">Code</a></p>
         </li>
       </ul>
     </section>
 
-    <!-- ── Skills & credentials ─────────────────────────────── -->
-    <section id="skills" class="wrap section" aria-labelledby="skills-title">
-      <header class="section-head" data-reveal>
-        <p class="kicker"><span>03</span> Skills &amp; credentials</p>
-        <h2 id="skills-title">What I work <em>with</em></h2>
-      </header>
-      <div class="skills">
-        <div class="skill" data-reveal>
-          <h3><span class="s-ico" aria-hidden="true">◆</span> AI &amp; data</h3>
-          <ul><li>Generative AI</li><li>Prompt engineering</li><li>Machine learning</li><li>Deep &amp; reinforcement learning</li><li>TensorFlow / Keras</li><li>scikit-learn &amp; pandas</li><li>ETL pipelines</li></ul>
-        </div>
-        <div class="skill" data-reveal>
-          <h3><span class="s-ico" aria-hidden="true">◇</span> Software</h3>
-          <ul><li>C# &amp; .NET Core</li><li>Xamarin.Forms</li><li>Python</li><li>JavaScript &amp; Angular</li><li>PHP</li><li>SQL</li></ul>
-        </div>
-        <div class="skill" data-reveal>
-          <h3><span class="s-ico" aria-hidden="true">▲</span> Platforms</h3>
-          <ul><li>Azure DevOps</li><li>PostgreSQL &amp; Supabase</li><li>Docker</li><li>Render</li><li>Jira &amp; Confluence</li></ul>
-        </div>
-        <div class="skill" data-reveal>
-          <h3><span class="s-ico" aria-hidden="true">●</span> Leadership</h3>
-          <ul><li>AI strategy</li><li>Team leadership</li><li>Agile delivery</li><li>IT service management</li><li>Cybersecurity</li></ul>
-        </div>
+    <!-- ── Experience as episodes ─────────────────────────────────── -->
+    <section id="experience" class="block episodes" aria-labelledby="exp-title">
+      <div class="ep-head">
+        <h2 id="exp-title">Episodes</h2>
+        <label class="season-pick">
+          <span class="visually-hidden">Season</span>
+          <select class="season-select">
+            <option value="3">Season 3: The AI years</option>
+            <option value="2">Season 2: Banking &amp; insurance</option>
+            <option value="1">Season 1: Origins</option>
+          </select>
+        </label>
       </div>
 
-      <div class="creds">
-        <div class="cred" data-reveal>
+      <div class="season" data-season="3">
+        <h3 class="season-title">Season 3: The AI years <span>2022 — present</span></h3>
+        <ol class="ep-list">
+          <li class="ep" id="ep-smartsearch" style="--h:358">
+            <span class="ep-num">1</span>
+            <span class="ep-thumb" aria-hidden="true"><span class="mono">AI</span><span class="ep-new">New episode</span></span>
+            <div class="ep-body">
+              <p class="ep-top"><strong>Lead AI Engineer</strong> <span class="ep-when">Jun 2026 — Present</span></p>
+              <p class="ep-at">SmartSearch</p>
+              <ul class="ep-points">
+                <li>Leading the design, development and deployment of AI-powered solutions.</li>
+                <li>Driving AI strategy and innovation across products and services.</li>
+                <li>Building and optimising machine-learning and generative-AI applications with cross-functional teams.</li>
+              </ul>
+            </div>
+          </li>
+          <li class="ep" id="ep-dhaf" style="--h:205">
+            <span class="ep-num">2</span>
+            <span class="ep-thumb" aria-hidden="true"><span class="mono">IT</span><span class="ep-new">Ongoing</span></span>
+            <div class="ep-body">
+              <p class="ep-top"><strong>IT Lead</strong> <span class="ep-when">Present</span></p>
+              <p class="ep-at">Digital Healthcare Access Foundation</p>
+              <ul class="ep-points">
+                <li>Leading the non-profit's technology: digital platforms, infrastructure, automation, cybersecurity and process improvement.</li>
+                <li>Rebuilt and hosts <a href="https://dhafinitiatives.org" rel="noopener">dhafinitiatives.org</a> on PostgreSQL, Docker and Render.</li>
+              </ul>
+            </div>
+          </li>
+          <li class="ep" style="--h:20">
+            <span class="ep-num">3</span>
+            <span class="ep-thumb" aria-hidden="true"><span class="mono">ResQ</span></span>
+            <div class="ep-body">
+              <p class="ep-top"><strong>AI Business Systems Developer</strong> <span class="ep-when">Dec 2024 — May 2026</span></p>
+              <p class="ep-at">ResQ</p>
+              <ul class="ep-points">
+                <li>Designed and implemented AI-driven solutions to optimise business processes, using advanced prompt engineering.</li>
+                <li>Built and maintained ETL pipelines for data integration and processing.</li>
+                <li>Worked on DevOps automation, scalability and reliability, aligning AI capabilities with business goals.</li>
+              </ul>
+            </div>
+          </li>
+          <li class="ep" style="--h:265">
+            <span class="ep-num">4</span>
+            <span class="ep-thumb" aria-hidden="true"><span class="mono">ML</span></span>
+            <div class="ep-body">
+              <p class="ep-top"><strong>Advanced AI Trainer</strong> <span class="ep-when">Nov 2022 — Nov 2024</span></p>
+              <p class="ep-at">Invisible Technologies Inc.</p>
+              <ul class="ep-points">
+                <li>Developed and improved machine-learning models, including deep learning and reinforcement learning.</li>
+                <li>Managed the AI development lifecycle from data collection to performance evaluation, and supervised data annotation.</li>
+                <li>Advocated ethical AI practice: transparency and mitigating bias in model development.</li>
+              </ul>
+            </div>
+          </li>
+        </ol>
+      </div>
+
+      <div class="season" data-season="2">
+        <h3 class="season-title">Season 2: Banking &amp; insurance <span>2018 — 2022</span></h3>
+        <ol class="ep-list">
+          <li class="ep" style="--h:330">
+            <span class="ep-num">1</span>
+            <span class="ep-thumb" aria-hidden="true"><span class="mono">Bank</span></span>
+            <div class="ep-body">
+              <p class="ep-top"><strong>Xamarin Developer</strong> <span class="ep-when">Jan 2022 — Dec 2022</span></p>
+              <p class="ep-at">Sterling Bank Plc</p>
+              <ul class="ep-points">
+                <li>Extended the Sterling One banking app across mobile devices with Xamarin.Forms.</li>
+                <li>Developed cloud-based SaaS payment products in an agile product team, with unit testing and documentation.</li>
+              </ul>
+            </div>
+          </li>
+          <li class="ep" style="--h:190">
+            <span class="ep-num">2</span>
+            <span class="ep-thumb" aria-hidden="true"><span class="mono">.NET</span></span>
+            <div class="ep-body">
+              <p class="ep-top"><strong>Full-stack Developer</strong> <span class="ep-when">Jul 2022 — Sep 2022</span></p>
+              <p class="ep-at">Parthian Partners</p>
+              <ul class="ep-points">
+                <li>Designed the Dealerfront application for the investment department with .NET Core, C#, SQL and Angular.</li>
+                <li>Strengthened backend services and reported monthly to executive management.</li>
+              </ul>
+            </div>
+          </li>
+          <li class="ep" style="--h:225">
+            <span class="ep-num">3</span>
+            <span class="ep-thumb" aria-hidden="true"><span class="mono">C#</span></span>
+            <div class="ep-body">
+              <p class="ep-top"><strong>Xamarin &amp; C# Developer</strong> <span class="ep-when">Jun 2018 — Sep 2022</span></p>
+              <p class="ep-at">AXA Mansard</p>
+              <ul class="ep-points">
+                <li>Team lead for mobile application development (myAXAsol).</li>
+                <li>Developed the service-desk web application and supported network infrastructure.</li>
+                <li>Researched insurtech and fintech for "Project Maximus", the group's five-year strategy.</li>
+              </ul>
+            </div>
+          </li>
+        </ol>
+      </div>
+
+      <div class="season" data-season="1">
+        <h3 class="season-title">Season 1: Origins <span>2014 — 2018</span></h3>
+        <ol class="ep-list">
+          <li class="ep" style="--h:28">
+            <span class="ep-num">1</span>
+            <span class="ep-thumb" aria-hidden="true"><span class="mono">DB</span></span>
+            <div class="ep-body">
+              <p class="ep-top"><strong>Application &amp; Database Manager</strong> <span class="ep-when">2017 — 2018</span></p>
+              <p class="ep-at">Access Bank Plc</p>
+            </div>
+          </li>
+          <li class="ep" style="--h:300">
+            <span class="ep-num">2</span>
+            <span class="ep-thumb" aria-hidden="true"><span class="mono">Biz</span></span>
+            <div class="ep-body">
+              <p class="ep-top"><strong>Business Development Manager</strong> <span class="ep-when">2016 — 2017</span></p>
+              <p class="ep-at">Direct Digital Limited</p>
+            </div>
+          </li>
+          <li class="ep" style="--h:160">
+            <span class="ep-num">3</span>
+            <span class="ep-thumb" aria-hidden="true"><span class="mono">Pilot</span></span>
+            <div class="ep-body">
+              <p class="ep-top"><strong>Software Developer Intern</strong> <span class="ep-when">2014 — 2016</span></p>
+              <p class="ep-at">Cyberspace Nigeria</p>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ── About + skills, laid out like a title's details ───────── -->
+    <section id="about" class="block about" aria-labelledby="about-title">
+      <h2 id="about-title" class="about-title">About <strong>Raphael Ariguzor</strong></h2>
+      <div class="about-grid">
+        <div class="about-main">
+          <p class="about-big">I'm a software engineer who moved from mobile banking and insurance apps into AI. I like building reliable, user-friendly systems that make organisations work better — and leading the teams that build them.</p>
+          <p>Today I lead AI engineering at SmartSearch. Before that I built AI-driven business systems at ResQ, trained and evaluated models at Invisible Technologies, and spent years shipping Xamarin and .NET apps for Sterling Bank and AXA Mansard. I also lead technology for the <a href="https://dhafinitiatives.org" rel="noopener">Digital Healthcare Access Foundation</a>, a non-profit strengthening health systems through digital tools.</p>
+        </div>
+        <dl id="skills" class="credits">
+          <div><dt>Genres</dt><dd>Generative AI, Prompt engineering, Machine learning, Deep &amp; reinforcement learning, TensorFlow / Keras, scikit-learn &amp; pandas, ETL pipelines</dd></div>
+          <div><dt>Cast</dt><dd>C# &amp; .NET Core, Xamarin.Forms, Python, JavaScript &amp; Angular, PHP, SQL</dd></div>
+          <div><dt>Filmed on</dt><dd>Azure DevOps, PostgreSQL &amp; Supabase, Docker, Render, Jira &amp; Confluence</dd></div>
+          <div><dt>Direction</dt><dd>AI strategy, Team leadership, Agile delivery, IT service management, Cybersecurity</dd></div>
+          <div><dt>Builds things that are</dt><dd>Reliable, User-friendly, Built to scale</dd></div>
+        </dl>
+      </div>
+
+      <div class="awards">
+        <div class="award-col">
           <h3>Education</h3>
           <ul>
             <li><strong>MSc, Artificial Intelligence &amp; Data Science</strong><span>University of Hull · 2022 — 2023</span></li>
             <li><strong>BTech, Computer Science</strong><span>Bells University of Technology · 2009 — 2015</span></li>
           </ul>
         </div>
-        <div class="cred" data-reveal>
+        <div class="award-col">
           <h3>Certifications</h3>
           <ul>
             <li><strong>Effective Agile Project Management with Jira &amp; Confluence</strong></li>
@@ -344,8 +382,8 @@
             <li><strong>ITIL Foundation</strong></li>
           </ul>
         </div>
-        <div class="cred" data-reveal>
-          <h3>Languages</h3>
+        <div class="award-col">
+          <h3>Audio</h3>
           <ul>
             <li><strong>English</strong><span>Full professional</span></li>
             <li><strong>Spanish</strong><span>Limited working</span></li>
@@ -354,38 +392,66 @@
       </div>
     </section>
 
-    <!-- ── About ────────────────────────────────────────────── -->
-    <section id="about" class="wrap section about" aria-labelledby="about-title">
-      <header class="section-head" data-reveal>
-        <p class="kicker"><span>04</span> About</p>
-        <h2 id="about-title">Software that <em>serves</em> the organisation</h2>
-      </header>
-      <div class="about-body" data-reveal>
-        <p class="about-big">I'm a software engineer who moved from mobile banking and insurance apps into AI. I like building reliable, user-friendly systems that make organisations work better — and leading the teams that build them.</p>
-        <p>Today I lead AI engineering at SmartSearch. Before that I built AI-driven business systems at ResQ, trained and evaluated models at Invisible Technologies, and spent years shipping Xamarin and .NET apps for Sterling Bank and AXA Mansard. I also lead technology for the <a href="https://dhafinitiatives.org" rel="noopener">Digital Healthcare Access Foundation</a>, a non-profit strengthening health systems through digital tools.</p>
-      </div>
-    </section>
-
-    <!-- ── Contact ──────────────────────────────────────────── -->
-    <section id="contact" class="section contact" aria-labelledby="contact-title">
-      <div class="wrap">
-        <p class="kicker" data-reveal><span>05</span> Contact</p>
-        <h2 id="contact-title" class="contact-title" data-reveal>Let's build <em>something.</em></h2>
-        <a class="big-mail" href="mailto:rafaelchisom@gmail.com" data-reveal>rafaelchisom@gmail.com <span aria-hidden="true">→</span></a>
-        <ul class="contact-links" data-reveal>
-          <li><a href="https://www.linkedin.com/in/raphael-ariguzor-59068612b" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></li>
-          <li><a href="https://github.com/rafaelchisom" rel="noopener">GitHub <span aria-hidden="true">↗</span></a></li>
-        </ul>
-      </div>
+    <!-- ── Contact ─────────────────────────────────────────────────── -->
+    <section id="contact" class="contact" aria-labelledby="contact-title">
+      <h2 id="contact-title">Ready to build something?</h2>
+      <p>Hiring, collaborating or just curious — send me a message.</p>
+      <a class="mail-pill" href="mailto:rafaelchisom@gmail.com">
+        <span class="mail-addr">rafaelchisom@gmail.com</span>
+        <span class="mail-go">Get in touch <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2.6"/></svg></span>
+      </a>
+      <ul class="contact-links">
+        <li><a href="https://www.linkedin.com/in/raphael-ariguzor-59068612b" rel="noopener">LinkedIn ↗</a></li>
+        <li><a href="https://github.com/rafaelchisom" rel="noopener">GitHub ↗</a></li>
+      </ul>
     </section>
   </main>
 
-  <footer class="wrap foot">
-    <p>© <span id="year">2026</span> Raphael Ariguzor</p>
-    <p class="foot-mid">Built by hand · no frameworks</p>
-    <a href="#">Back to top <span aria-hidden="true">↑</span></a>
+  <footer class="foot">
+    <p class="foot-q">Questions? <a href="mailto:rafaelchisom@gmail.com">Email me</a></p>
+    <ul class="foot-links">
+      <li><a href="nicu.html">NICU Network case study</a></li>
+      <li><a href="dhaf.html">DHAF case study</a></li>
+      <li><a href="oya.html">Oya Quiz case study</a></li>
+      <li><a href="gym-log.html">Gym Log case study</a></li>
+      <li><a href="https://www.linkedin.com/in/raphael-ariguzor-59068612b" rel="noopener">LinkedIn</a></li>
+      <li><a href="https://github.com/rafaelchisom" rel="noopener">GitHub</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#">Back to top</a></li>
+    </ul>
+    <p class="foot-code">Built by hand · no frameworks</p>
+    <p class="foot-copy">© <span id="year">2026</span> Raphael Ariguzor</p>
   </footer>
 
-  <script src="script.js" defer></script>
+  <!-- ── Title details modal (filled by home.js) ────────────────── -->
+  <dialog class="modal" aria-labelledby="m-title">
+    <div class="m-art">
+      <span class="mono" aria-hidden="true"></span>
+      <button type="button" class="m-close round" aria-label="Close">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="2.4"/></svg>
+      </button>
+      <div class="m-art-text">
+        <p class="series"><span class="r-badge" aria-hidden="true">R</span> Project</p>
+        <h2 id="m-title"></h2>
+        <div class="m-actions"></div>
+      </div>
+    </div>
+    <div class="m-body">
+      <div class="m-main">
+        <p class="m-meta"></p>
+        <p class="m-desc"></p>
+      </div>
+      <dl class="m-side">
+        <div><dt>Cast</dt><dd class="m-stack"></dd></div>
+        <div><dt>Genres</dt><dd class="m-genres"></dd></div>
+      </dl>
+    </div>
+    <div class="m-more">
+      <h3>More like this</h3>
+      <ul class="m-grid"></ul>
+    </div>
+  </dialog>
+
+  <script src="home.js" defer></script>
 </body>
 </html>
